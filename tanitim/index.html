@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>LezJet İşletme Tanıtımı</title>
+<meta name="description" content="LezJet: işletmenize kendi adınızla dijital mağaza. Ne alırsınız, ne yaparsınız, nasıl çalışır.">
+<meta name="theme-color" content="#173a8e">
+<meta property="og:title" content="LezJet İşletme Tanıtımı">
+<meta property="og:description" content="Kendi alan adınız, kendi markanız, kendi müşteriniz. Başlangıç yılına özel %7.">
+<meta property="og:image" content="https://lezjet.com/images/home/support-local.jpg">
+<link rel="icon" href="../icon-192.png">
+<link rel="apple-touch-icon" href="../icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,500;0,600;0,700;0,800;1,800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: warm, plain shopkeeper talk; a neighbour explaining, not an ad
+   IDEA: the shop window: big food photos, then the counter where everything is laid out plainly
+   PICTURE: lezjet.com's own photography and step illustrations, the store screenshots
+   COLOUR and TYPE: LezJet navy + orange on white; Archivo 800/500
+   LAYOUT: phone-first long scroll with sticky section chips; bands alternate white and navy */
+:root{color-scheme:light;--bg:#ffffff;--soft-bg:#f2f4f9;--ink:#0f1b3d;--soft:#5a6482;--line:#dde2ee;--navy:#173a8e;--blue:#1d4fb8;--or:#f26a1b;--orSoft:#fff1e8;--ok:#11804a;--okSoft:#e6f6ee}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:118px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:var(--blue)}
+:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+.top{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line);padding:calc(8px + env(safe-area-inset-top)) max(16px,calc(50% - 340px)) 0}
+.top .row{display:flex;align-items:center;gap:10px;justify-content:space-between}
+.top img.logo{height:34px;width:auto}
+.top .cta{background:var(--or);color:#fff;text-decoration:none;font-weight:700;border-radius:999px;padding:9px 16px;font-size:15px;white-space:nowrap}
+.nav{display:flex;gap:6px;overflow-x:auto;padding:10px 0;scrollbar-width:none}
+.nav::-webkit-scrollbar{display:none}
+.nav a{flex:none;text-decoration:none;color:var(--ink);background:var(--soft-bg);border-radius:999px;padding:7px 13px;font-size:14px;font-weight:600}
+.nav a.on{background:var(--navy);color:#fff}
+.wrap{max-width:680px;margin:0 auto;padding:0 16px}
+section{padding:36px 0}
+section.alt{background:var(--soft-bg)}
+section.navy{background:var(--navy);color:#fff}
+section.navy p,section.navy .lead{color:#d6def7}
+h1{font-size:clamp(34px,9vw,52px);line-height:1.03;margin:0 0 12px;font-weight:800;letter-spacing:-.6px;text-wrap:balance}
+h2{font-size:clamp(26px,7vw,34px);line-height:1.08;margin:0 0 10px;font-weight:800;text-wrap:balance}
+h3{font-size:18px;margin:0 0 4px;font-weight:700}
+p{margin:0 0 12px}.lead{font-size:18px;color:var(--soft)}
+.eyebrow{font-weight:700;color:var(--or);margin:0 0 6px}
+.hero{position:relative;color:#fff;background:#0b1a44}
+.hero .ph{position:absolute;inset:0;background:url(https://lezjet.com/images/home/slider/shop-tisch.jpg) center/cover}
+.hero .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,26,68,.55),rgba(11,26,68,.92) 70%)}
+.hero .in{position:relative;padding:40px 0 30px}
+.hero .lead{color:#e3e9fb}
+.badge{display:inline-flex;align-items:baseline;gap:10px;background:var(--or);border-radius:18px;padding:10px 16px;margin:6px 0 14px}
+.badge b{font-size:44px;line-height:1;font-weight:800}
+.badge span{font-weight:700;line-height:1.2}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:6px}
+.facts div{background:rgba(255,255,255,.12);border-radius:14px;padding:10px;font-size:13px;line-height:1.25;font-weight:600}
+.facts b{display:block;font-size:20px}
+.foods{display:flex;gap:10px;overflow-x:auto;padding:16px 0 4px;scrollbar-width:none}
+.foods::-webkit-scrollbar{display:none}
+.foods img{flex:none;width:74px;height:74px;border-radius:50%;object-fit:cover;border:3px solid rgba(255,255,255,.85)}
+.pic{border-radius:18px;overflow:hidden;margin:16px 0;background:var(--soft-bg)}
+.pic img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.node{background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:14px;font-weight:700;line-height:1.25}
+.node small{display:block;font-weight:500;color:var(--soft);font-size:14px;margin-top:4px}
+.node.o{background:var(--or);border-color:var(--or);color:#fff}.node.o small{color:#ffe6d6}
+.arr{text-align:center;color:var(--or);font-weight:800;font-size:22px;line-height:1;margin:6px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));gap:10px;margin-top:14px}
+.grid div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px}
+.grid h3{font-size:16px}.grid p{font-size:15px;color:var(--soft);margin:0}
+.grid .ic{width:36px;height:36px;border-radius:10px;background:var(--orSoft);color:var(--or);display:grid;place-items:center;font-weight:800;margin-bottom:8px}
+.steps{list-style:none;margin:16px 0 0;padding:0;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:56px minmax(0,1fr);gap:12px;align-items:start;padding:12px 0;border-top:1px solid var(--line)}
+.steps li:first-child{border-top:0}
+.steps .im{width:56px;height:56px;border-radius:14px;background:var(--soft-bg);display:grid;place-items:center;overflow:hidden;position:relative}
+.steps .im img{width:44px;height:44px;object-fit:contain}
+.steps .im::after{content:counter(s);position:absolute;top:-2px;left:-2px;width:22px;height:22px;border-radius:50%;background:var(--or);color:#fff;font-size:12px;font-weight:800;display:grid;place-items:center}
+section.navy .steps li{border-color:rgba(255,255,255,.15)}
+section.navy .steps .im{background:rgba(255,255,255,.95)}
+.split{display:flex;height:58px;border-radius:12px;overflow:hidden;font-weight:700;font-size:14px;color:#fff;margin:14px 0 6px}
+.split div{display:flex;align-items:center;justify-content:center;text-align:center;padding:4px}
+table{width:100%;border-collapse:collapse;font-size:16px;background:#fff;border-radius:16px;overflow:hidden}
+th,td{text-align:left;padding:12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--soft);background:var(--soft-bg)}
+.calc{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px;margin-top:16px}
+.calc label{display:block;font-weight:700;margin-bottom:6px}
+.num{position:relative}.num input{width:100%;font:inherit;font-size:22px;font-weight:700;text-align:right;padding:12px 52px 12px 14px;border:1.5px solid var(--line);border-radius:12px;min-height:52px}
+.num span{position:absolute;right:14px;top:50%;transform:translateY(-50%);color:var(--soft);font-weight:700}
+.out{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}
+.out div{background:var(--soft-bg);border-radius:12px;padding:12px}
+.out small{display:block;color:var(--soft);font-weight:600;font-size:13px}
+.out b{font-size:22px;white-space:nowrap}
+.out div.k{background:var(--okSoft)}.out div.k b{color:var(--ok)}
+.note{font-size:14px;color:var(--soft)}
+section.navy .note{color:#b9c6ee}
+.check{list-style:none;padding:0;margin:14px 0 0}
+.check li{position:relative;padding:10px 0 10px 40px;border-top:1px solid var(--line)}
+.check li:first-child{border-top:0}
+.check li::before{content:"";position:absolute;left:0;top:10px;width:26px;height:26px;border-radius:8px;border:2px solid var(--or)}
+.check li b{display:block}
+.day{position:relative;margin:16px 0 0;padding-left:20px;border-left:3px solid rgba(255,255,255,.25)}
+.day div{position:relative;padding:0 0 18px 8px}
+.day div::before{content:"";position:absolute;left:-29px;top:4px;width:15px;height:15px;border-radius:50%;background:var(--or);border:3px solid var(--navy)}
+.day b{display:block;color:#fff;font-size:17px}
+.day span{color:#cfd9f6;font-size:15px}
+.gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding:4px 0 8px;margin-top:14px}
+.gal figure{flex:0 0 88%;scroll-snap-align:start;margin:0;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.gal img{width:100%;aspect-ratio:1422/713;object-fit:contain;background:#fff;border-bottom:1px solid var(--line)}
+.gal figcaption{padding:10px 14px;font-size:15px}
+.gal figcaption b{display:block}
+.galnav{display:flex;justify-content:space-between;gap:8px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 18px;border-radius:14px;font-weight:700;font:inherit;font-weight:700;cursor:pointer;border:1.5px solid var(--line);background:#fff;color:var(--ink);text-decoration:none}
+.btn.or{background:var(--or);border-color:var(--or);color:#fff}
+.btn.wh{background:#fff;color:var(--navy);border-color:#fff}
+.devices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}
+.devices div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px;font-size:14px;font-weight:600;text-align:center}
+.devices img{width:100%;aspect-ratio:1;object-fit:contain;margin-bottom:6px}
+details{background:#fff;border:1px solid var(--line);border-radius:14px;margin:10px 0}
+summary{padding:15px 16px;font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:10px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--or);font-size:22px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{padding:0 16px 14px;margin:0;color:var(--soft)}
+.rep{background:#fff;color:var(--ink);border-radius:18px;padding:18px;margin-top:16px}
+.rep .who{font-size:22px;font-weight:800}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.pay{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:10px}
+.pay img{height:30px;width:auto;background:#fff;border-radius:6px;padding:2px 4px}
+footer{padding:24px 0 40px;font-size:14px;color:var(--soft)}
+@media(max-width:380px){.facts{grid-template-columns:1fr}.out{grid-template-columns:1fr}.top img.logo{height:28px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="row">
+    <img class="logo" src="https://lezjet.com/images/themes/tr/logo.png" alt="LezJet">
+    <a class="cta" href="#basla">Başlayalım</a>
+  </div>
+  <nav class="nav" id="nav">
+    <a href="#nedir">LezJet nedir</a><a href="#neler">Ne alırsınız</a><a href="#siparis">Sipariş</a><a href="#odeme">Ödeme</a><a href="#ucret">Ücret</a><a href="#sizden">Sizden istenen</a><a href="#ekip">Ekibimiz</a><a href="#ekran">Ekranlar</a><a href="#sorular">Sorular</a><a href="#basla">Başlayalım</a>
+  </nav>
+</header>
+
+<section class="hero" style="padding:0">
+  <div class="ph"></div>
+  <div class="wrap in">
+    <p class="eyebrow" style="color:#ffb98c">Yakınlardan lezzetler, kendi markanızla</p>
+    <h1>Restoranınız.<br>Markanız.<br>Müşteriniz.</h1>
+    <p class="lead">LezJet, işletmenize kendi adınızla çalışan bir internet mağazası kurar. Müşterileriniz size doğrudan sipariş verir, siz de yaptığınız işe odaklanırsınız.</p>
+    <div class="badge"><b>%7</b><span>Başlangıç yılına özel<br>hizmet bedeli</span></div>
+    <div class="facts"><div><b>0 TL</b>aylık sabit ücret</div><div><b>0 TL</b>kurulum ücreti</div><div><b>2 kanal</b>kendi mağazanız ve lezjet.com</div></div>
+    <div class="foods" aria-hidden="true">
+      <img src="https://lezjet.com/images/home/slider/gericht-doener.jpg" alt=""><img src="https://lezjet.com/images/home/slider/gericht-adana.jpg" alt=""><img src="https://lezjet.com/images/home/slider/gericht-pizza.jpg" alt=""><img src="https://lezjet.com/images/home/slider/gericht-burger.jpg" alt=""><img src="https://lezjet.com/images/home/slider/gericht-duerum.jpg" alt=""><img src="https://lezjet.com/images/home/slider/gericht-kuenefe.jpg" alt=""><img src="https://lezjet.com/images/home/slider/gericht-baklava.jpg" alt="">
+    </div>
+  </div>
+</section>
+
+<section id="nedir"><div class="wrap">
+  <p class="eyebrow">LezJet nedir?</p>
+  <h2>Mahallenizin lezzetleri için adil bir sipariş platformu</h2>
+  <p class="lead">Müşteri sipariş verdiğinde para mahallede, yan sokaktaki işletmede kalır. Yüksek platform ücretleri dayatmayız; her işletme kendi kimliğini ve görünümünü korur.</p>
+  <div class="pic"><img src="https://lezjet.com/images/home/local-ordering.jpg" alt="Akıllı telefonuyla mahallesindeki restorandan sipariş veren müşteri" loading="lazy"></div>
+  <h3>Müşteri size iki yoldan ulaşır</h3>
+  <div class="two" style="margin-top:10px">
+    <div class="node">Kendi adresiniz<small>örneğin isletmeniz.com · sosyal medyanız, paketiniz, kasanız</small></div>
+    <div class="node">lezjet.com ve LezJet uygulaması<small>sizi haritadan ve kategoriden bulan müşteri</small></div>
+  </div>
+  <div class="arr">↓</div>
+  <div class="node o">Sizin mağazanız<small>kendi adınız, logonuz, menünüz ve fiyatlarınız</small></div>
+</div></section>
+
+<section id="neler" class="alt"><div class="wrap">
+  <p class="eyebrow">Ne alırsınız?</p>
+  <h2>Tek pakette her şey</h2>
+  <p class="lead">Hepsi kurulumla birlikte gelir, ayrıca ücret istemez.</p>
+  <div class="grid">
+    <div><div class="ic">1</div><h3>Kendi online mağazanız</h3><p>Kendi alan adınızla, logonuz ve renklerinizle.</p></div>
+    <div><div class="ic">2</div><h3>lezjet.com'da yer</h3><p>Ortak platformda ve müşteri uygulamasında listelenirsiniz.</p></div>
+    <div><div class="ic">3</div><h3>Yönetim paneli ve uygulaması</h3><p>Siparişleri anlık bildirimle görür, telefondan yönetirsiniz.</p></div>
+    <div><div class="ic">4</div><h3>Menü yönetimi</h3><p>Ürün, fiyat, fotoğraf, alerjen ve etiketleri kendiniz değiştirirsiniz.</p></div>
+    <div><div class="ic">5</div><h3>Online ya da nakit ödeme</h3><p>Visa, MasterCard, troy ile iyzico altyapısı; isterseniz nakit.</p></div>
+    <div><div class="ic">6</div><h3>Teslimat veya gel-al</h3><p>Kuryenizi siz seçersiniz; sürücü uygulaması ücretsiz.</p></div>
+    <div><div class="ic">7</div><h3>Kampanya ve sadakat</h3><p>İndirim kodu, damga kartı, sadık müşteriye özel avantaj; kararı sizin.</p></div>
+    <div><div class="ic">8</div><h3>Müşteri bilgisi sizde</h3><p>Müşterilerinizle telefon ve e-postayla doğrudan iletişim kurarsınız.</p></div>
+    <div><div class="ic">9</div><h3>İstatistikler</h3><p>Ciro, sipariş, en çok satan ürün ve tekrar sipariş oranı.</p></div>
+    <div><div class="ic">10</div><h3>Dört dil</h3><p>Türkçe, İngilizce, Almanca ve Fransızca.</p></div>
+  </div>
+  <h3 style="margin-top:22px">İsterseniz cihaz da var</h3>
+  <p class="note">Opsiyoneldir; mağaza bunlarsız da çalışır.</p>
+  <div class="devices">
+    <div><img src="https://lezjet.com/images/devices/sunmi-v2s.jpg" alt="" loading="lazy">Yazıcılı mobil sipariş terminali</div>
+    <div><img src="https://lezjet.com/images/devices/munbyn-p047.jpg" alt="" loading="lazy">Fiş yazıcısı</div>
+  </div>
+</div></section>
+
+<section id="siparis"><div class="wrap">
+  <p class="eyebrow">Bir sipariş nasıl işler?</p>
+  <h2>Müşteriden mutfağınıza</h2>
+  <div class="pic"><img src="https://lezjet.com/images/home/delivery-or-pickup.jpg" alt="Yerel restoranda sipariş teslimi" loading="lazy"></div>
+  <ol class="steps">
+    <li><div class="im"><img src="https://lezjet.com/images/register/how-it-works/step-1-order-phone.svg" alt=""></div><div><h3>Müşteri sipariş verir</h3><p class="note">Mağazanızdan ya da LezJet uygulamasından menünüzü açar, seçer, sepete ekler. Garnitür gibi seçimleri sistem kendisi sorar.</p></div></li>
+    <li><div class="im"><img src="https://lezjet.com/images/register/how-it-works/step-2-payment.svg" alt=""></div><div><h3>Öder</h3><p class="note">Kartla online öder ya da nakit seçer. Teslimat mı, gel-al mı, kendisi seçer.</p></div></li>
+    <li><div class="im"><img src="https://lezjet.com/images/register/how-it-works/step-6-dashboard.svg" alt=""></div><div><h3>Sipariş size düşer</h3><p class="note">Panelinizde ve telefonunuzda anlık bildirim. Onaylar, hazırlarsınız; müşteri hazır olma saatini görür.</p></div></li>
+    <li><div class="im"><img src="https://lezjet.com/images/register/how-it-works/step-5-check.svg" alt=""></div><div><h3>Teslim edilir</h3><p class="note">Kendi kuryeniz ya da seçtiğiniz kurye götürür, veya müşteri gelip alır. Müşteri siparişini uygulamadan takip eder.</p></div></li>
+  </ol>
+</div></section>
+
+<section id="odeme" class="navy"><div class="wrap">
+  <p class="eyebrow">Paranız nasıl gelir?</p>
+  <h2>Online ödemeler hesabınıza otomatik aktarılır</h2>
+  <ol class="steps">
+    <li><div class="im"><img src="https://lezjet.com/images/register/how-it-works/step-2-payment.svg" alt=""></div><div><h3>Müşteri güvenli öder</h3><p class="note">Ödeme, güvenli ödeme sistemine gider.</p></div></li>
+    <li><div class="im"><img src="https://lezjet.com/images/register/how-it-works/step-5-check.svg" alt=""></div><div><h3>Hizmet bedeli kendiliğinden düşülür</h3><p class="note">Elle hesap yok; sistem payını ayırır, kalanını size ayırır.</p></div></li>
+    <li><div class="im"><img src="https://lezjet.com/images/register/how-it-works/step-4-bank-transfer.svg" alt=""></div><div><h3>Hesabınıza geçer</h3><p class="note">Ciro kayıtlı banka hesabınıza aktarılır; günlük ya da tercih ettiğiniz düzende.</p></div></li>
+    <li><div class="im"><img src="https://lezjet.com/images/register/how-it-works/step-6-dashboard.svg" alt=""></div><div><h3>Hepsini panelde görürsünüz</h3><p class="note">Her sipariş, her ciro, her ödeme tek ekranda.</p></div></li>
+  </ol>
+  <div class="split"><div style="flex:93;background:#2b56c9">100 TL'lik siparişte 93 TL sizin</div><div style="flex:7;background:var(--or)">7</div></div>
+  <p class="note">93 TL; ödeme altyapısı kesintisi ve KDV düşülmeden önceki tutardır. Nakit siparişlerde para doğrudan sizin elinizdedir.</p>
+  <div class="pay"><img src="https://lezjet.com/images/payments/visa.svg" alt="Visa"><img src="https://lezjet.com/images/payments/mastercard.svg" alt="MasterCard"><img src="https://lezjet.com/images/payments/troy.svg" alt="troy"><img src="https://lezjet.com/images/payments/iyzico.svg" alt="iyzico"></div>
+</div></section>
+
+<section id="ucret"><div class="wrap">
+  <p class="eyebrow">Ne ödersiniz?</p>
+  <h2>Satış varsa %7, satış yoksa hiçbir şey</h2>
+  <p class="lead">Başlangıç yılında katılan işletmelere özel kampanya. Neyi, kime ödediğinizi baştan bilin.</p>
+  <table><thead><tr><th>Kalem</th><th>Tutar</th></tr></thead><tbody>
+  <tr><td><b>LezJet hizmet bedeli</b><br><span class="note">yalnızca gerçekleşen satıştan</span></td><td><b>%7</b> <span class="note">başlangıç yılı kampanyası</span></td></tr>
+  <tr><td><b>Aylık sabit ücret</b></td><td><b>0 TL</b></td></tr>
+  <tr><td><b>Kurulum</b></td><td><b>0 TL</b></td></tr>
+  <tr><td><b>Ödeme altyapısı kesintisi</b><br><span class="note">online kart ödemelerinde</span></td><td>Ayrıca, ödeme sağlayıcısının oranı</td></tr>
+  <tr><td><b>Alan adı</b><br><span class="note">mağazanızın internet adresi</span></td><td>Yıllık bedeli size ait</td></tr>
+  <tr><td><b>Kurye</b></td><td>Kendi seçiminiz; gel-al ile hiç olmayabilir</td></tr>
+  </tbody></table>
+  <p class="note" style="margin-top:8px">Belirtilen oranlara yasal KDV ayrıca eklenir. Kampanyanın süresi ve koşulları size yazılı olarak iletilir.</p>
+  <div class="calc">
+    <label for="ciro">Ayda ne kadar online satış yapıyorsunuz?</label>
+    <div class="num"><input id="ciro" inputmode="decimal" placeholder="100.000" value="100.000"><span>TL</span></div>
+    <div class="out"><div><small>LezJet hizmet bedeli (%7)</small><b id="o1">7.000 TL</b></div><div class="k"><small>Size kalan</small><b id="o2">93.000 TL</b></div></div>
+    <p class="note" style="margin:10px 0 0">Ödeme altyapısı kesintisi ve KDV hariç. Kendi rakamınızla deneyin; bu bir sipariş garantisi değildir.</p>
+  </div>
+</div></section>
+
+<section id="sizden" class="alt"><div class="wrap">
+  <p class="eyebrow">Sizden ne istiyoruz?</p>
+  <h2>Hazırlamanız gerekenler</h2>
+  <p class="lead">Hepsini bir kerede, tek liste olarak isteriz. Eksik olanı birlikte tamamlarız.</p>
+  <ul class="check">
+    <li><b>Menü ve fiyat listesi</b>Kâğıt menünüzün fotoğrafı bile yeter.</li>
+    <li><b>Ürün fotoğrafları</b>Varsa gönderin; yoksa çekimde yardımcı oluruz.</li>
+    <li><b>Logonuz</b>Yoksa işletme adınızla sade bir görünüm hazırlarız.</li>
+    <li><b>Çalışma saatleri</b>Hangi gün, hangi saatlerde sipariş aldığınız.</li>
+    <li><b>Teslimat bilgisi</b>Teslimat bölgeniz ve ücretiniz ya da yalnızca gel-al.</li>
+    <li><b>Alan adı tercihi</b>Mağazanızın adresi; yıllık bedeli size aittir.</li>
+    <li><b>Ödeme ve hesap bilgileri</b>Online ödemelerin aktarılacağı hesap için gereken belgeler; size yazılı listelenir.</li>
+    <li><b>Siparişleri takip edecek kişi</b>Eğitimi ona birlikte veriyoruz.</li>
+  </ul>
+</div></section>
+
+<section id="ekip" class="navy"><div class="wrap">
+  <p class="eyebrow">Biz ne yapıyoruz?</p>
+  <h2>Saha ekibimizin bir günü</h2>
+  <p class="lead">Masa başından değil, mahallenizden çalışıyoruz. Her işletmeyle birebir ilgileniyoruz.</p>
+  <div class="day">
+    <div><b>Sabah: mahalleyi planlarız</b><span>Hangi sokakta, hangi işletmeye uğrayacağımızı belirleriz. Randevulu ziyaretler önce gelir.</span></div>
+    <div><b>Ziyaret: önce sizi dinleriz</b><span>Bugün siparişi nasıl aldığınızı, sizi neyin yorduğunu ve beklentinizi sorarız. Kendi rakamlarınızla birlikte maliyet kıyaslaması yaparız.</span></div>
+    <div><b>Kurulum: mağazanızı hazırlarız</b><span>Menünüzü, fiyatlarınızı, fotoğraflarınızı, saatlerinizi ve renklerinizi girer, mağazayı yayına almadan size gösteririz.</span></div>
+    <div><b>Eğitim: birlikte deneriz</b><span>Siparişleri takip edecek kişiye paneli gösterir, baştan sona bir deneme siparişi yaparız.</span></div>
+    <div><b>Tanıtım: müşterinizi taşırız</b><span>Kasa ve masa için karekod, paket kartı, Instagram ve Google bağlantınız için destek veririz.</span></div>
+    <div><b>Akşam: takip ederiz</b><span>İlk 30 gün düzenli ararız; sorunu çözer, ilk ayın sonunda birlikte değerlendiririz.</span></div>
+  </div>
+</div></section>
+
+<section id="ekran"><div class="wrap">
+  <p class="eyebrow">Mağazanız nasıl görünür?</p>
+  <h2>Gerçek ekranlar</h2>
+  <div class="gal" id="gal">
+    <figure><img src="../img/s3.jpg" alt="" loading="lazy"><figcaption><b>Sizin mağazanız</b>Logo, menü, kategoriler; kampanyalı fiyatlar.</figcaption></figure>
+    <figure><img src="../img/s4.jpg" alt="" loading="lazy"><figcaption><b>Gel-al veya teslimat</b>Müşteri saati seçer, hazır olma saatini görür.</figcaption></figure>
+    <figure><img src="../img/s5.jpg" alt="" loading="lazy"><figcaption><b>Doğru sipariş</b>Zorunlu seçimler yapılmadan ürün sepete girmez.</figcaption></figure>
+    <figure><img src="../img/s6.jpg" alt="" loading="lazy"><figcaption><b>Yönetim paneli</b>Menü, görünüm, ödeme, indirim ayarları.</figcaption></figure>
+    <figure><img src="../img/s7.jpg" alt="" loading="lazy"><figcaption><b>Menü yönetimi</b>Sürükle, sırala, yayından kaldır.</figcaption></figure>
+    <figure><img src="../img/s9.jpg" alt="" loading="lazy"><figcaption><b>Alerjen bilgisi</b>14 temel alerjen ürün sayfasında.</figcaption></figure>
+    <figure><img src="../img/s10.jpg" alt="" loading="lazy"><figcaption><b>Ürün etiketleri</b>Vegan, organik, acılı rozetleri.</figcaption></figure>
+    <figure><img src="../img/s12.jpg" alt="" loading="lazy"><figcaption><b>Vitrin ve renkler</b>Tanıtım alanı sizin elinizde.</figcaption></figure>
+  </div>
+  <div class="galnav"><button class="btn" type="button" data-g="-1">Önceki</button><a class="btn" href="https://recep.lezjet.com" target="_blank" rel="noopener">Canlı örnek mağaza</a><button class="btn" type="button" data-g="1">Sonraki</button></div>
+</div></section>
+
+<section id="sorular" class="alt"><div class="wrap">
+  <p class="eyebrow">Aklınıza takılanlar</p>
+  <h2>Sık sorulan sorular</h2>
+  <details><summary>Başka bir platformdayım, onu bırakmam gerekir mi?</summary><p>Hayır. LezJet'i ek kanal olarak kullanabilirsiniz. Sizi zaten tanıyan düzenli müşterinizi kendi mağazanıza taşıdıkça kesintiden kurtulursunuz.</p></details>
+  <details><summary>Sipariş geleceğini nereden bileyim?</summary><p>Kesin sipariş sözü vermiyoruz. Aylık sabit ücret olmadığı için satış olmayan ayda LezJet'e bir şey ödemezsiniz; yalnızca alan adının yıllık bedeli size aittir.</p></details>
+  <details><summary>Kampanyalara katılmak zorunda mıyım?</summary><p>Hayır. İndirim, kampanya ve damga kartı tamamen sizin kararınızdır.</p></details>
+  <details><summary>Kuryem yok, ne olacak?</summary><p>Gel-al siparişiyle başlayabilirsiniz. Teslimat isterseniz kuryenizi siz seçersiniz; LezJet kurye sağlamaz.</p></details>
+  <details><summary>Bilgisayardan anlamam, zor mu?</summary><p>Kurulumu biz yapıyoruz. Siparişleri telefondan bile takip edersiniz; eğitimi birlikte veriyoruz.</p></details>
+  <details><summary>%7 ne kadar geçerli?</summary><p>Başlangıç yılında katılan işletmelere özel bir kampanyadır. Süresi ve koşulları size yazılı olarak iletilir.</p></details>
+  <details><summary>Müşterim yabancıysa?</summary><p>Mağazanız Türkçe, İngilizce, Almanca ve Fransızca çalışır.</p></details>
+  <details><summary>Yasal sayfalar nerede?</summary><p>Kullanım Koşulları, Mesafeli Satış Sözleşmesi, Gizlilik Politikası ve Teslimat ve İade koşulları lezjet.com'un alt kısmında yer alır.</p></details>
+</div></section>
+
+<section id="basla" class="navy"><div class="wrap">
+  <p class="eyebrow">Başlayalım</p>
+  <h2>Mağazanız birkaç adımda hazır</h2>
+  <ol class="steps" style="margin-bottom:6px">
+    <li><div class="im"><img src="https://lezjet.com/images/register/how-it-works/step-1-order-phone.svg" alt=""></div><div><h3>Tanışma</h3><p class="note">Temsilcimiz sizi ziyaret eder, sorularınızı cevaplar.</p></div></li>
+    <li><div class="im"><img src="https://lezjet.com/images/register/how-it-works/step-5-check.svg" alt=""></div><div><h3>Yazılı koşullar ve bilgileriniz</h3><p class="note">Koşullar yazılı iletilir; siz menü ve bilgilerinizi verirsiniz.</p></div></li>
+    <li><div class="im"><img src="https://lezjet.com/images/register/how-it-works/step-6-dashboard.svg" alt=""></div><div><h3>Mağaza, onay, deneme</h3><p class="note">Mağazanızı hazırlarız, size gösteririz, birlikte deneme siparişi yaparız.</p></div></li>
+    <li><div class="im"><img src="https://lezjet.com/images/register/how-it-works/step-4-bank-transfer.svg" alt=""></div><div><h3>Satışa başlarsınız</h3><p class="note">İlk 30 gün yanınızdayız.</p></div></li>
+  </ol>
+  <div class="rep" id="rep">
+    <p class="eyebrow" style="margin:0">LezJet temsilciniz</p>
+    <div class="who" id="repName">LezJet saha ekibi</div>
+    <p id="repTel" class="note" style="margin:4px 0 0">Size bu bağlantıyı gönderen temsilcimize mesajla dönebilirsiniz.</p>
+    <div class="links"><a class="btn or" id="repCall" href="#" hidden>Ara</a><a class="btn" id="repWa" href="#" hidden target="_blank" rel="noopener">WhatsApp</a><a class="btn" href="https://lezjet.com/register" target="_blank" rel="noopener">Online başvuru</a></div>
+  </div>
+  <div class="links">
+    <a class="btn wh" href="https://lezjet.com" target="_blank" rel="noopener">lezjet.com</a>
+    <a class="btn wh" href="https://recep.lezjet.com" target="_blank" rel="noopener">Örnek mağaza</a>
+    <a class="btn wh" href="https://apps.apple.com/tr/app/lezjet-tr/id6769927449?l=tr" target="_blank" rel="noopener">App Store</a>
+    <a class="btn wh" href="https://play.google.com/store/apps/details?id=com.fourunit.lezjet.customer&hl=tr" target="_blank" rel="noopener">Google Play</a>
+  </div>
+</div></section>
+
+<footer><div class="wrap">LezJet · Yakınlardan lezzetler kapına gelsin. Bu sayfa bilgilendirme amaçlıdır; ücret ve kampanya koşulları yazılı sözleşmede yer alır.</div></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const n=v=>{const x=parseFloat(String(v||'').replace(/\./g,'').replace(',','.'));return isFinite(x)?x:0};
+const tl=v=>Math.round(v).toLocaleString('tr-TR')+' TL';
+const upd=()=>{const c=n($('ciro').value);$('o1').textContent=tl(c*.07);$('o2').textContent=tl(c*.93)};
+$('ciro').addEventListener('input',upd);upd();
+document.querySelectorAll('[data-g]').forEach(b=>b.addEventListener('click',()=>{const g=$('gal');g.scrollBy({left:+b.dataset.g*g.clientWidth*.9,behavior:'smooth'})}));
+const q=new URLSearchParams(location.search),ad=(q.get('ad')||'').trim().slice(0,60),tel=(q.get('tel')||'').replace(/[^\d+]/g,'').slice(0,16);
+if(ad){$('repName').textContent=ad;$('repTel').textContent=tel?tel:'';}
+if(tel){const c=$('repCall');c.href='tel:'+tel;c.hidden=false;const w=$('repWa'),d=tel.replace(/^\+/,'').replace(/^0/,'90');w.href='https://wa.me/'+d+'?text='+encodeURIComponent('Merhaba, LezJet tanıtımını inceledim.');w.hidden=false;if(!ad)$('repTel').textContent=tel}
+const links=[...document.querySelectorAll('#nav a')],secs=links.map(a=>document.querySelector(a.getAttribute('href')));
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){const i=secs.indexOf(e.target);links.forEach((a,j)=>a.classList.toggle('on',j===i));links[i]?.scrollIntoView({inline:'center',block:'nearest'})}})},{rootMargin:'-40% 0px -55% 0px'});
+secs.forEach(s=>s&&io.observe(s));
+}
+</script>
+</body>
+</html>
