@@ -21,7 +21,7 @@
    LAYOUT: phone-first long scroll with sticky section chips; bands alternate white and navy */
 :root{color-scheme:light;--bg:#ffffff;--soft-bg:#f2f4f9;--ink:#0f1b3d;--soft:#5a6482;--line:#dde2ee;--navy:#173a8e;--blue:#1d4fb8;--or:#f26a1b;--orSoft:#fff1e8;--ok:#11804a;--okSoft:#e6f6ee}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:118px}
+html{scroll-padding-top:118px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
 img{max-width:100%;display:block}
 a{color:var(--blue)}
@@ -30,7 +30,7 @@ a{color:var(--blue)}
 .top .row{display:flex;align-items:center;gap:10px;justify-content:space-between}
 .top img.logo{height:34px;width:auto}
 .top .cta{background:var(--or);color:#fff;text-decoration:none;font-weight:700;border-radius:999px;padding:9px 16px;font-size:15px;white-space:nowrap}
-.nav{display:flex;gap:6px;overflow-x:auto;padding:10px 0;scrollbar-width:none}
+.nav{display:flex;gap:6px;overflow-x:auto;overscroll-behavior-x:contain;position:relative;padding:10px 0;scrollbar-width:none}
 .nav::-webkit-scrollbar{display:none}
 .nav a{flex:none;text-decoration:none;color:var(--ink);background:var(--soft-bg);border-radius:999px;padding:7px 13px;font-size:14px;font-weight:600}
 .nav a.on{background:var(--navy);color:#fff}
@@ -103,7 +103,7 @@ section.navy .note{color:#b9c6ee}
 .day div::before{content:"";position:absolute;left:-29px;top:4px;width:15px;height:15px;border-radius:50%;background:var(--or);border:3px solid var(--navy)}
 .day b{display:block;color:#fff;font-size:17px}
 .day span{color:#cfd9f6;font-size:15px}
-.gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding:4px 0 8px;margin-top:14px}
+.gal{display:flex;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;gap:12px;padding:4px 0 8px;margin-top:14px}
 .gal figure{flex:0 0 88%;scroll-snap-align:start;margin:0;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
 .gal img{width:100%;aspect-ratio:1422/713;object-fit:contain;background:#fff;border-bottom:1px solid var(--line)}
 .gal figcaption{padding:10px 14px;font-size:15px}
@@ -275,14 +275,14 @@ footer{padding:24px 0 40px;font-size:14px;color:var(--soft)}
   <p class="eyebrow">Mağazanız nasıl görünür?</p>
   <h2>Gerçek ekranlar</h2>
   <div class="gal" id="gal">
-    <figure><img src="../img/s3.jpg" alt="" loading="lazy"><figcaption><b>Sizin mağazanız</b>Logo, menü, kategoriler; kampanyalı fiyatlar.</figcaption></figure>
-    <figure><img src="../img/s4.jpg" alt="" loading="lazy"><figcaption><b>Gel-al veya teslimat</b>Müşteri saati seçer, hazır olma saatini görür.</figcaption></figure>
-    <figure><img src="../img/s5.jpg" alt="" loading="lazy"><figcaption><b>Doğru sipariş</b>Zorunlu seçimler yapılmadan ürün sepete girmez.</figcaption></figure>
-    <figure><img src="../img/s6.jpg" alt="" loading="lazy"><figcaption><b>Yönetim paneli</b>Menü, görünüm, ödeme, indirim ayarları.</figcaption></figure>
-    <figure><img src="../img/s7.jpg" alt="" loading="lazy"><figcaption><b>Menü yönetimi</b>Sürükle, sırala, yayından kaldır.</figcaption></figure>
-    <figure><img src="../img/s9.jpg" alt="" loading="lazy"><figcaption><b>Alerjen bilgisi</b>14 temel alerjen ürün sayfasında.</figcaption></figure>
-    <figure><img src="../img/s10.jpg" alt="" loading="lazy"><figcaption><b>Ürün etiketleri</b>Vegan, organik, acılı rozetleri.</figcaption></figure>
-    <figure><img src="../img/s12.jpg" alt="" loading="lazy"><figcaption><b>Vitrin ve renkler</b>Tanıtım alanı sizin elinizde.</figcaption></figure>
+    <figure><img src="../img/s3.jpg" alt=""><figcaption><b>Sizin mağazanız</b>Logo, menü, kategoriler; kampanyalı fiyatlar.</figcaption></figure>
+    <figure><img src="../img/s4.jpg" alt=""><figcaption><b>Gel-al veya teslimat</b>Müşteri saati seçer, hazır olma saatini görür.</figcaption></figure>
+    <figure><img src="../img/s5.jpg" alt=""><figcaption><b>Doğru sipariş</b>Zorunlu seçimler yapılmadan ürün sepete girmez.</figcaption></figure>
+    <figure><img src="../img/s6.jpg" alt=""><figcaption><b>Yönetim paneli</b>Menü, görünüm, ödeme, indirim ayarları.</figcaption></figure>
+    <figure><img src="../img/s7.jpg" alt=""><figcaption><b>Menü yönetimi</b>Sürükle, sırala, yayından kaldır.</figcaption></figure>
+    <figure><img src="../img/s9.jpg" alt=""><figcaption><b>Alerjen bilgisi</b>14 temel alerjen ürün sayfasında.</figcaption></figure>
+    <figure><img src="../img/s10.jpg" alt=""><figcaption><b>Ürün etiketleri</b>Vegan, organik, acılı rozetleri.</figcaption></figure>
+    <figure><img src="../img/s12.jpg" alt=""><figcaption><b>Vitrin ve renkler</b>Tanıtım alanı sizin elinizde.</figcaption></figure>
   </div>
   <div class="galnav"><button class="btn" type="button" data-g="-1">Önceki</button><a class="btn" href="https://recep.lezjet.com" target="_blank" rel="noopener">Canlı örnek mağaza</a><button class="btn" type="button" data-g="1">Sonraki</button></div>
 </div></section>
@@ -337,8 +337,9 @@ const q=new URLSearchParams(location.search),ad=(q.get('ad')||'').trim().slice(0
 if(ad){$('repName').textContent=ad;$('repTel').textContent=tel?tel:'';}
 if(tel){const c=$('repCall');c.href='tel:'+tel;c.hidden=false;const w=$('repWa'),d=tel.replace(/^\+/,'').replace(/^0/,'90');w.href='https://wa.me/'+d+'?text='+encodeURIComponent('Merhaba, LezJet tanıtımını inceledim.');w.hidden=false;if(!ad)$('repTel').textContent=tel}
 const links=[...document.querySelectorAll('#nav a')],secs=links.map(a=>document.querySelector(a.getAttribute('href')));
-const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){const i=secs.indexOf(e.target);links.forEach((a,j)=>a.classList.toggle('on',j===i));links[i]?.scrollIntoView({inline:'center',block:'nearest'})}})},{rootMargin:'-40% 0px -55% 0px'});
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){const i=secs.indexOf(e.target);links.forEach((a,j)=>a.classList.toggle('on',j===i));const a=links[i],nv=document.getElementById('nav');if(a&&nv)nv.scrollTo({left:a.offsetLeft-nv.clientWidth/2+a.offsetWidth/2})}})},{rootMargin:'-40% 0px -55% 0px'});
 secs.forEach(s=>s&&io.observe(s));
+links.forEach((a,i)=>a.addEventListener('click',e=>{const t=secs[i];if(!t)return;e.preventDefault();window.scrollTo({top:t.getBoundingClientRect().top+scrollY-118,behavior:'smooth'})}));
 }
 </script>
 </body>
